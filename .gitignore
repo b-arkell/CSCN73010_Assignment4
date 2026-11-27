@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+wheel-test/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Python / pytest cache
+__pycache__/
+.pytest_cache/
